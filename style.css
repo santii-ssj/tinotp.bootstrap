@@ -1,0 +1,17 @@
+/* estilos.css */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    padding-top: 70px;
+}
+
+section {
+    margin: 40px 0;
+}
+
+footer {
+    background-color: #f8f8fa;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
